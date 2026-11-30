@@ -39,7 +39,7 @@ Inscend uses your information to provide the features you choose, including writ
 - Reflections in You, People, and World are stored in the app's local data store and protected by your device's security (iOS device security on iPhone; Android's app-private storage and device lock on Android)
 - Cloud AI API keys are stored in the iOS Keychain on iOS, and on Android are encrypted with a key held in the Android Keystore
 - The App uses HTTPS for all network communications
-- No sensitive financial information is collected or stored. If you leave an optional tip on Android, the payment is handled by Google Play; Inscend does not receive or store your payment details
+- No sensitive financial information is collected or stored. The optional tip link opens a page in your browser; any payment is handled there, and Inscend does not receive or store your payment details
 
 ## Retention, Deletion, and Your Choices
 
