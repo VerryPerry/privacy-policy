@@ -1,6 +1,6 @@
 # Privacy Policy for Inscend
 
-**Last Updated:** November 12, 2026
+**Last Updated:** November 29, 2026
 
 ## Overview
 
@@ -11,13 +11,14 @@ Inscend ("the App") is committed to protecting your privacy. This Privacy Policy
 ### User-Generated Content
 - Reflections and Kept notes in You, People entries, and World Areas, reflections, commitments, and tentative memory you create in the App
 - These are stored locally on your device by default
-- Optional: If you enable cloud sync features, this data may be stored on iCloud servers
+- Optional: On iOS, if you enable cloud sync features, this data may be stored on iCloud servers
+- On Android, Inscend does not offer its own cloud sync. If Android's Auto Backup is enabled on your device, Android may include Inscend's saved data (but not AI provider keys or person photos) in your Google backup, which is governed by Google's terms and your Google account settings
 - Saving in People and World preserves authored writing and the exact AI conversation separately. In You, AI perspectives you explicitly choose to keep retain their exact source and provider provenance separately from your writing. Eligible saved conversations and perspectives are included in optional iCloud sync and backups
 
 ### User-Initiated Exports
 - Inscend can create a complete, portable JSON backup when you explicitly request one in Settings
 - Complete backups include available You, People, and World records, saved media, saved AI conversations or source-backed memory, and user preferences. They never include AI provider credentials, OAuth tokens, biometric state, notification authorization, active timer sessions, caches, or Demo Mode data
-- Prepared export files use iOS file protection and are removed when you rebuild the export or leave its Settings surface. A copy you share is governed by the destination you choose and its privacy practices
+- On iOS, prepared export files use iOS file protection. Prepared export files are removed when you rebuild the export or leave its Settings surface. A copy you share is governed by the destination you choose and its privacy practices
 
 ### Optional AI
 
@@ -35,15 +36,16 @@ Inscend uses your information to provide the features you choose, including writ
 
 ## Data Security
 
-- Reflections in You, People, and World are stored in the app's local data store and protected by iOS device security
-- Cloud AI API keys are stored in the iOS Keychain
+- Reflections in You, People, and World are stored in the app's local data store and protected by your device's security (iOS device security on iPhone; Android's app-private storage and device lock on Android)
+- Cloud AI API keys are stored in the iOS Keychain on iOS, and on Android are encrypted with a key held in the Android Keystore
 - The App uses HTTPS for all network communications
-- No sensitive financial information is collected or stored
+- No sensitive financial information is collected or stored. If you leave an optional tip on Android, the payment is handled by Google Play; Inscend does not receive or store your payment details
 
 ## Retention, Deletion, and Your Choices
 
 - **On your device:** You can delete individual items or use **Erase all Inscend data on this device** in Privacy settings. You can export a copy of your saved data before erasing it.
 - **iCloud:** Apple stores synced records when you enable iCloud sync. If sync is active for the current launch, erasing your data queues deletions for iCloud; keep the app open while it syncs. Erasing a local-only store does not delete records already in iCloud. Turning off sync stops further syncing and does not itself erase existing cloud records.
+- **Android backup:** If Android's Auto Backup copied Inscend's data to your Google account, erasing data in the app does not remove that backup copy. Manage or delete it in your device's backup settings or your Google account.
 - **Exports and AI providers:** In-app deletion does not remove copies you previously shared or data already sent to an AI provider. Use the destination’s controls or contact the provider to request deletion of those copies.
 - **Support:** If you email us, we receive your email address and whatever you choose to include so we can respond. You can contact us at the address below to ask about or request deletion of information you sent us.
 
@@ -55,5 +57,5 @@ We may update this Privacy Policy from time to time. The date at the top shows w
 
 If you have questions about this Privacy Policy or our privacy practices, please contact:
 
-**Verry Perry**  
+**VerryPerry**  
 [verryperrysworld@gmail.com](mailto:verryperrysworld@gmail.com)
